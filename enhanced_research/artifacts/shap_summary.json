@@ -1,0 +1,226 @@
+{
+  "n_shap_validation": 4000,
+  "base_log_odds": -0.018047648113567863,
+  "top10_mean_abs_shap": [
+    {
+      "feature": "eqpdays",
+      "mean_abs_shap": 0.18339494908096193
+    },
+    {
+      "feature": "change_mou_rel_approx",
+      "mean_abs_shap": 0.18019498637798487
+    },
+    {
+      "feature": "months",
+      "mean_abs_shap": 0.12687015803737106
+    },
+    {
+      "feature": "mou_vs_life_avg",
+      "mean_abs_shap": 0.09999515247781543
+    },
+    {
+      "feature": "hnd_price",
+      "mean_abs_shap": 0.08299778555854108
+    },
+    {
+      "feature": "crclscod",
+      "mean_abs_shap": 0.07940290574182726
+    },
+    {
+      "feature": "months_cliff_11_12",
+      "mean_abs_shap": 0.0711514231394817
+    },
+    {
+      "feature": "lor",
+      "mean_abs_shap": 0.07072067270033199
+    },
+    {
+      "feature": "area",
+      "mean_abs_shap": 0.06917274231907958
+    },
+    {
+      "feature": "totmrc_Mean",
+      "mean_abs_shap": 0.06404807299069842
+    }
+  ],
+  "local_profiles": [
+    {
+      "profile": "High_Risk_Red",
+      "val_row": 86614,
+      "pred_prob": 0.9272983625309471,
+      "actual_churn": 1,
+      "top_drivers": [
+        {
+          "feature": "change_mou_rel_approx",
+          "value": "nan",
+          "shap": 0.7447894885072048
+        },
+        {
+          "feature": "mou_vs_life_avg",
+          "value": "0.0",
+          "shap": 0.5813569188519545
+        },
+        {
+          "feature": "months_cliff_11_12",
+          "value": "1",
+          "shap": 0.2626649962138096
+        },
+        {
+          "feature": "months",
+          "value": "12",
+          "shap": 0.21293007142164275
+        },
+        {
+          "feature": "eqpdays",
+          "value": "354.0",
+          "shap": 0.16847541949066033
+        },
+        {
+          "feature": "mou_trend_3_vs_life",
+          "value": "0.0",
+          "shap": 0.10059862248058069
+        },
+        {
+          "feature": "totmrc_Mean",
+          "value": "29.74",
+          "shap": 0.06869581381598008
+        },
+        {
+          "feature": "lor",
+          "value": "2.0",
+          "shap": 0.06606560094948208
+        },
+        {
+          "feature": "drop_vce_Mean",
+          "value": "0.0",
+          "shap": -0.061935560344749195
+        },
+        {
+          "feature": "crclscod",
+          "value": "AA",
+          "shap": 0.05927208228051256
+        }
+      ]
+    },
+    {
+      "profile": "Moderate_Risk_Amber",
+      "val_row": 34086,
+      "pred_prob": 0.5799512280477378,
+      "actual_churn": 1,
+      "top_drivers": [
+        {
+          "feature": "change_mou_rel_approx",
+          "value": "-0.08169934640522876",
+          "shap": -0.1592536236202574
+        },
+        {
+          "feature": "eqpdays",
+          "value": "552.0",
+          "shap": 0.12513708776152885
+        },
+        {
+          "feature": "mou_vs_life_avg",
+          "value": "0.6628855331576323",
+          "shap": 0.11804960628026662
+        },
+        {
+          "feature": "drop_vce_Mean",
+          "value": "9.666666667",
+          "shap": 0.07945275444976185
+        },
+        {
+          "feature": "peak_vce_ratio",
+          "value": "0.8918918918918919",
+          "shap": -0.0791619359464833
+        },
+        {
+          "feature": "crclscod",
+          "value": "AA",
+          "shap": 0.07299055608066404
+        },
+        {
+          "feature": "lor",
+          "value": "2.0",
+          "shap": 0.07211830443816328
+        },
+        {
+          "feature": "mou_trend_3_vs_life",
+          "value": "0.6811382577106632",
+          "shap": 0.06418981923310121
+        },
+        {
+          "feature": "da_Mean",
+          "value": "7.6725",
+          "shap": 0.059796957191208186
+        },
+        {
+          "feature": "drop_blk_rate",
+          "value": "0.1036036036036036",
+          "shap": 0.05399962372361529
+        }
+      ]
+    },
+    {
+      "profile": "Low_Risk_Green",
+      "val_row": 8755,
+      "pred_prob": 0.08985358548743541,
+      "actual_churn": 0,
+      "top_drivers": [
+        {
+          "feature": "hnd_price",
+          "value": "199.9899902",
+          "shap": -0.3314573414297092
+        },
+        {
+          "feature": "eqpdays",
+          "value": "56.0",
+          "shap": -0.2724743585134069
+        },
+        {
+          "feature": "eqpdays_per_month",
+          "value": "1.6470588235294117",
+          "shap": -0.25626703036405046
+        },
+        {
+          "feature": "change_mou_rel_approx",
+          "value": "0.13853503184713375",
+          "shap": -0.18009397946858954
+        },
+        {
+          "feature": "months",
+          "value": "34",
+          "shap": -0.14665292860444062
+        },
+        {
+          "feature": "lor",
+          "value": "12.0",
+          "shap": -0.1325975816305375
+        },
+        {
+          "feature": "mou_vs_life_avg",
+          "value": "1.4255337614997396",
+          "shap": -0.10048167920260173
+        },
+        {
+          "feature": "area",
+          "value": "OHIO AREA",
+          "shap": -0.09262375981328434
+        },
+        {
+          "feature": "eqp_tenure_ratio",
+          "value": "0.054112815557434475",
+          "shap": -0.06943855084959095
+        },
+        {
+          "feature": "uniqsubs",
+          "value": "2",
+          "shap": 0.05043427750413745
+        }
+      ]
+    }
+  ],
+  "fold_rank_spearman_mean": 0.9844690233120152,
+  "fold_rank_spearman_min": 0.9798531557800422,
+  "fold_rank_spearman_max": 0.9899256894229004,
+  "non_causal_note": "SHAP values quantify predictive log-odds attribution within LightGBM_Tuned; they do not identify causal treatment effects."
+}

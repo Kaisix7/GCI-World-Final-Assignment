@@ -1,0 +1,148 @@
+{
+  "env": {
+    "python": "3.14.5",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4"
+  },
+  "files": {
+    "Client.csv": {
+      "bytes": 17937775,
+      "sha256": "264a58512dc857fff29e11ef43fd53bc4407be23aac9dcc2c0df23536c800778",
+      "matches_course_archive": true
+    },
+    "Record.csv": {
+      "bytes": 30182432,
+      "sha256": "5bd563bb77b357920832510b78d6842060d928cb5de8c0aaf79aa2a647e2271a",
+      "matches_course_archive": true
+    }
+  },
+  "merged_shape": [
+    100000,
+    100
+  ],
+  "churn_counts": {
+    "0": 50438,
+    "1": 49562
+  },
+  "churn_rate": 0.49562,
+  "missing_gt35": {
+    "numbcars": 49.366,
+    "dwllsize": 38.308,
+    "HHstatin": 37.923
+  },
+  "negative_non_change": [
+    {
+      "feature": "rev_Mean",
+      "neg_count": 5,
+      "min_val": -6.1675,
+      "max_val": 3843.2625,
+      "churn_when_neg": 40.0
+    },
+    {
+      "feature": "totmrc_Mean",
+      "neg_count": 23,
+      "min_val": -26.915,
+      "max_val": 409.99,
+      "churn_when_neg": 47.82608695652174
+    },
+    {
+      "feature": "avg6rev",
+      "neg_count": 3,
+      "min_val": -2.0,
+      "max_val": 866.0,
+      "churn_when_neg": 66.66666666666666
+    },
+    {
+      "feature": "eqpdays",
+      "neg_count": 133,
+      "min_val": -5.0,
+      "max_val": 1823.0,
+      "churn_when_neg": 35.338345864661655
+    }
+  ],
+  "zero_denominators": [
+    {
+      "feature": "mou_Mean",
+      "zero_count": 1615,
+      "zero_pct": 1.6150000000000002
+    },
+    {
+      "feature": "rev_Mean",
+      "zero_count": 12,
+      "zero_pct": 0.012
+    },
+    {
+      "feature": "totmrc_Mean",
+      "zero_count": 329,
+      "zero_pct": 0.329
+    },
+    {
+      "feature": "ovrrev_Mean",
+      "zero_count": 42552,
+      "zero_pct": 42.552
+    },
+    {
+      "feature": "attempt_Mean",
+      "zero_count": 8160,
+      "zero_pct": 8.16
+    },
+    {
+      "feature": "plcd_vce_Mean",
+      "zero_count": 8169,
+      "zero_pct": 8.169
+    },
+    {
+      "feature": "avg6mou",
+      "zero_count": 718,
+      "zero_pct": 0.718
+    },
+    {
+      "feature": "avg6rev",
+      "zero_count": 0,
+      "zero_pct": 0.0
+    },
+    {
+      "feature": "avgmou",
+      "zero_count": 36,
+      "zero_pct": 0.036000000000000004
+    },
+    {
+      "feature": "avgrev",
+      "zero_count": 0,
+      "zero_pct": 0.0
+    },
+    {
+      "feature": "totcalls",
+      "zero_count": 23,
+      "zero_pct": 0.023
+    },
+    {
+      "feature": "totmou",
+      "zero_count": 23,
+      "zero_pct": 0.023
+    }
+  ],
+  "dictionary_check": {
+    "change_mou_vs_abs_diff_corr": 0.9024620170182645,
+    "change_mou_vs_pct_change_corr": 0.10606977004049867,
+    "change_rev_vs_abs_diff_corr": 0.9439766260813698,
+    "change_rev_vs_pct_change_corr": 0.44449430212155844
+  },
+  "high_corr_pairs_gt095": 19,
+  "contract_type_columns": [],
+  "campaign_treatment_columns": [
+    "recv_sms_Mean"
+  ],
+  "split_sizes": {
+    "train": 70000,
+    "val": 10000,
+    "test": 20000
+  },
+  "unseen_test_categories": {
+    "crclscod": [
+      "ZF"
+    ]
+  },
+  "historical_test_set_note": "The 20,000-record test partition (random_state=42) underwent historical exploratory inspection in the original repository; it is kept strictly frozen during all new modeling, tuning, calibration, and threshold decisions in enhanced_research/."
+}

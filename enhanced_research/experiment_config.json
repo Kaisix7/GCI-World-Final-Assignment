@@ -1,0 +1,35 @@
+{
+  "project": "GCI World 2026 September — Enhanced Research Upgrade",
+  "random_state": 42,
+  "split": {
+    "strategy": "Stratified 3-way (70/10/20)",
+    "train_n": 70000,
+    "val_n": 10000,
+    "test_n": 20000,
+    "cv_folds": 5,
+    "historical_test_set_inspection_disclosed": true
+  },
+  "data_provenance": {
+    "client_csv_sha256": "264a58512dc857fff29e11ef43fd53bc4407be23aac9dcc2c0df23536c800778",
+    "record_csv_sha256": "5bd563bb77b357920832510b78d6842060d928cb5de8c0aaf79aa2a647e2271a"
+  },
+  "champion_model": {
+    "name": "LightGBM_Tuned",
+    "params": {
+      "n_estimators": 600,
+      "learning_rate": 0.025,
+      "num_leaves": 40,
+      "max_depth": 7,
+      "subsample": 0.8,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.7,
+      "min_child_samples": 60,
+      "reg_alpha": 1.5,
+      "reg_lambda": 4.0,
+      "cat_smooth": 20.0,
+      "cat_l2": 10.0
+    }
+  },
+  "python_version": "3.14.5",
+  "omp_num_threads_note": "Use OMP_NUM_THREADS=4 on macOS ARM64 when combining LightGBM, XGBoost, and CatBoost."
+}

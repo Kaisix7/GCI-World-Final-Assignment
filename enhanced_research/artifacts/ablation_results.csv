@@ -1,0 +1,5 @@
+Feature_Set,Num_Features,Val_ROC_AUC,Val_PR_AUC,Val_Brier
+Raw_NoAdj_Only,109,0.69925,0.69125,0.21924
+Engineered_NoAdj,150,0.71162,0.70607,0.2154
+Engineered_NoAdj_NoChangeMouRev,146,0.70037,0.69087,0.21897
+Engineered_NoCliffFlags,147,0.71016,0.70454,0.21577

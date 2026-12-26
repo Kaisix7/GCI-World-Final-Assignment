@@ -1,0 +1,102 @@
+{
+  "clv_gross_18": 900.0,
+  "clv_ebitda_18": 450.0,
+  "clv_dcf_18_10pct": 417.65,
+  "sample_prior_test": 0.4956,
+  "pilot_power": {
+    "Red_SamplePrior_N3000_80_20": {
+      "p0": 0.79034,
+      "n_treat": 2400,
+      "n_ctrl": 600,
+      "break_even_drop_pp": 17.78,
+      "mde_unpooled_pp": 5.29,
+      "mde_pooled_h0_pp": 5.48,
+      "power_at_be_pct": 100.0,
+      "n_total_req_for_be": 331
+    },
+    "Amber_SamplePrior_N7000_50_50": {
+      "p0": 0.58927,
+      "n_treat": 3500,
+      "n_ctrl": 3500,
+      "break_even_drop_pp": 3.33,
+      "mde_unpooled_pp": 3.31,
+      "mde_pooled_h0_pp": 3.31,
+      "power_at_be_pct": 80.49,
+      "n_total_req_for_be": 6913
+    },
+    "Amber_SamplePrior_DCF_N7000_50_50": {
+      "p0": 0.58927,
+      "n_treat": 3500,
+      "n_ctrl": 3500,
+      "break_even_drop_pp": 3.59,
+      "mde_unpooled_pp": 3.31,
+      "mde_pooled_h0_pp": 3.31,
+      "power_at_be_pct": 85.92,
+      "n_total_req_for_be": 5959
+    },
+    "Red_RealWorld2pct_Top10_N3000_80_20": {
+      "p0": 0.09974,
+      "n_treat": 2400,
+      "n_ctrl": 600,
+      "break_even_drop_pp": 19.15,
+      "mde_unpooled_pp": 3.7,
+      "mde_pooled_h0_pp": 3.43,
+      "power_at_be_pct": 100.0,
+      "n_total_req_for_be": 43
+    },
+    "Amber_RealWorld2pct_Next30_N10000_50_50": {
+      "p0": 0.03575,
+      "n_treat": 5000,
+      "n_ctrl": 5000,
+      "break_even_drop_pp": 3.59,
+      "mde_unpooled_pp": 0.97,
+      "mde_pooled_h0_pp": 0.97,
+      "power_at_be_pct": 100.0,
+      "n_total_req_for_be": 425
+    }
+  },
+  "optimal_policy_summary": [
+    {
+      "Prior_Pct": 2.0,
+      "Opt_Red_Fleet": 0,
+      "Opt_Amber_Fleet": 150,
+      "Opt_NoOffer_Fleet": 99850,
+      "Opt_Cost_Fleet_USD": 2250.0,
+      "Opt_Net_DCF_Fleet_USD": 368.0,
+      "Opt_DCF_ROI_Pct": 16.37
+    },
+    {
+      "Prior_Pct": 5.0,
+      "Opt_Red_Fleet": 0,
+      "Opt_Amber_Fleet": 3085,
+      "Opt_NoOffer_Fleet": 96915,
+      "Opt_Cost_Fleet_USD": 46275.0,
+      "Opt_Net_DCF_Fleet_USD": 15451.0,
+      "Opt_DCF_ROI_Pct": 33.39
+    },
+    {
+      "Prior_Pct": 10.0,
+      "Opt_Red_Fleet": 0,
+      "Opt_Amber_Fleet": 10235,
+      "Opt_NoOffer_Fleet": 89765,
+      "Opt_Cost_Fleet_USD": 153525.0,
+      "Opt_Net_DCF_Fleet_USD": 76628.0,
+      "Opt_DCF_ROI_Pct": 49.91
+    },
+    {
+      "Prior_Pct": 49.56,
+      "Opt_Red_Fleet": 0,
+      "Opt_Amber_Fleet": 90310,
+      "Opt_NoOffer_Fleet": 9690,
+      "Opt_Cost_Fleet_USD": 1354650.0,
+      "Opt_Net_DCF_Fleet_USD": 1655257.0,
+      "Opt_DCF_ROI_Pct": 122.19
+    }
+  ],
+  "ks_max_shift": 0.0106,
+  "area_auc_range": [
+    0.6669,
+    0.728
+  ],
+  "assumptions_note": "ARPU ($50), margin (50%), discount rate (10% annual), intervention costs ($80 Red, $15 Amber), save rates (12-32% Red, 8-20% Amber), and deployment priors (2%/5%/10%) are explicit scenario assumptions, not observed Company A causal data."
+}

@@ -1,0 +1,74 @@
+{
+  "random_state": 42,
+  "feature_count": 150,
+  "num_features": 131,
+  "cat_features": 19,
+  "split_sizes": {
+    "train": 70000,
+    "val": 10000,
+    "test": 20000
+  },
+  "cv_top_model": "TriBlend_40_35_25",
+  "test_top_model": "LightGBM_Tuned",
+  "lgbm_cv_auc": 0.70648,
+  "lgbm_test_auc": 0.70585,
+  "triblend_cv_auc": 0.70703,
+  "triblend_test_auc": 0.70544,
+  "no_cliff_val_auc": 0.71016,
+  "val_profit_opt_threshold": 0.56,
+  "val_youden_threshold": 0.48381715747758874,
+  "delong_test_serialized": {
+    "TriBlend_vs_LightGBM_Test": {
+      "auc_1": 0.705441699405202,
+      "auc_2": 0.70585267123086,
+      "diff": -0.00041097182565807966,
+      "se": 0.0004992526246288808,
+      "z": -0.8231740914002713,
+      "p_value": 0.4104090000481677,
+      "ci95_low": -0.0013894889891177809,
+      "ci95_high": 0.0005675453378016216
+    },
+    "LightGBM_vs_CatBoost_Test": {
+      "auc_1": 0.70585267123086,
+      "auc_2": 0.7018971149125789,
+      "diff": 0.00395555631828115,
+      "se": 0.0011379618698370486,
+      "z": 3.476000754618931,
+      "p_value": 0.0005089508539566356,
+      "ci95_low": 0.0017251920376206782,
+      "ci95_high": 0.006185920598941623
+    },
+    "LightGBM_vs_XGBoost_Test": {
+      "auc_1": 0.70585267123086,
+      "auc_2": 0.7018413155914794,
+      "diff": 0.004011355639380598,
+      "se": 0.0007805361162038869,
+      "z": 5.139231300262827,
+      "p_value": 2.75864658894065e-07,
+      "ci95_low": 0.0024815329629882094,
+      "ci95_high": 0.005541178315772987
+    },
+    "LightGBM_vs_RF_Test": {
+      "auc_1": 0.70585267123086,
+      "auc_2": 0.6858597929823685,
+      "diff": 0.019992878248491497,
+      "se": 0.0018390660663869626,
+      "z": 10.87121263009849,
+      "p_value": 0.0,
+      "ci95_low": 0.016388374993183304,
+      "ci95_high": 0.02359738150379969
+    },
+    "LightGBM_vs_LogRegOHE_Test": {
+      "auc_1": 0.70585267123086,
+      "auc_2": 0.6622647657834623,
+      "diff": 0.04358790544739777,
+      "se": 0.00259587530795325,
+      "z": 16.79121694091123,
+      "p_value": 0.0,
+      "ci95_low": 0.03850008333545257,
+      "ci95_high": 0.04867572755934296
+    }
+  },
+  "final_fit_runtime_s": 74.8,
+  "historical_test_set_disclosure": "Test set (n=20,000) underwent historical exploratory inspection in the original repository; kept strictly frozen during all new modeling, tuning, calibration, and threshold decisions."
+}

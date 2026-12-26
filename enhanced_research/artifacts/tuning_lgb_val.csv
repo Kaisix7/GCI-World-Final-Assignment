@@ -1,0 +1,5 @@
+Config,Val_ROC_AUC,Val_PR_AUC,Val_Brier,Val_LogLoss,Fit_Time_s
+LGB_shallow_reg,0.70821,0.70328,0.21649,0.62125,5.2
+LGB_medium_reg,0.71162,0.70607,0.2154,0.61873,6.1
+LGB_deeper_reg,0.71153,0.7064,0.21541,0.61869,14.0
+LGB_balanced_wt,0.71134,0.70562,0.21554,0.61907,10.4

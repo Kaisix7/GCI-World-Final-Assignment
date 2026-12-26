@@ -1,0 +1,82 @@
+{
+  "n_numeric_tested": 77,
+  "n_numeric_sig_fdr005": 68,
+  "n_cat_tested": 21,
+  "n_cat_sig_fdr005": 16,
+  "top5_numeric_cliffs": [
+    {
+      "feature": "eqpdays",
+      "cliffs_delta": 0.1479519277932324,
+      "cohens_d": 0.22683410282552827,
+      "mw_q_fdr": 0.0
+    },
+    {
+      "feature": "hnd_price",
+      "cliffs_delta": -0.11694731179517814,
+      "cohens_d": -0.20747773885657073,
+      "mw_q_fdr": 9.05173362536586e-228
+    },
+    {
+      "feature": "totmrc_Mean",
+      "cliffs_delta": -0.0849265784026324,
+      "cohens_d": -0.13744413911603592,
+      "mw_q_fdr": 2.995427646843882e-118
+    },
+    {
+      "feature": "mou_opkv_Mean",
+      "cliffs_delta": -0.08254211368370301,
+      "cohens_d": -0.09791153311249613,
+      "mw_q_fdr": 6.179208444110662e-112
+    },
+    {
+      "feature": "mou_cvce_Mean",
+      "cliffs_delta": -0.08137935925671891,
+      "cohens_d": -0.10422748882559364,
+      "mw_q_fdr": 6.75400926381483e-109
+    }
+  ],
+  "top5_cat_cramers_v": [
+    {
+      "feature": "hnd_webcap",
+      "cramers_v": 0.09104574915646252,
+      "q_fdr": 4.824607727725905e-178
+    },
+    {
+      "feature": "crclscod",
+      "cramers_v": 0.08128380687500764,
+      "q_fdr": 5.5890555742526886e-105
+    },
+    {
+      "feature": "asl_flag",
+      "cramers_v": 0.06944445618930387,
+      "q_fdr": 7.254930722245369e-106
+    },
+    {
+      "feature": "ethnic",
+      "cramers_v": 0.06498799866589115,
+      "q_fdr": 2.053672974197973e-78
+    },
+    {
+      "feature": "dualband",
+      "cramers_v": 0.054046088734013495,
+      "q_fdr": 2.303789995231772e-61
+    }
+  ],
+  "highest_area": {
+    "area_clean": "NORTHWEST/ROCKY MOUNTAIN AREA",
+    "count": 4328,
+    "mean": 0.5690850277264325
+  },
+  "lowest_area": {
+    "area_clean": "MIDWEST AREA",
+    "count": 6346,
+    "mean": 0.45902930980144974
+  },
+  "ny_churn_pct": 50.02703189763922,
+  "ne_churn_pct": 51.74247982391783,
+  "month_11_churn_pct": 65.12641673931996,
+  "month_11_n": 8029,
+  "month_12_churn_pct": 61.859771258080556,
+  "months_gt30_churn_pct": 48.67708730461304,
+  "rq2_note": "No contract-type column exists in the Company A dataset; only tenure and handset-age lifecycle proxies can be analyzed."
+}
